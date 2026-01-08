@@ -1,0 +1,5 @@
+kevin@LaptopKebin MINGW64 ~/OneDrive/Documents/00_Projects/Coursera/Intro to Github/mcino-Introduction-to-Git-and-GitHub (bug-fix-revert)
+$ git branch -vv
+* bug-fix-revert 72ad1e9 Revert "Fix type: Update copyright year from 2022 to 2023"
+  bug-fix-typo   6b14b17 Fix type: Update copyright year from 2022 to 2023
+  main           6b14b17 [origin/main: ahead 1] Fix type: Update copyright year from 2022 to 2023
