@@ -1,0 +1,11 @@
+kevin@LaptopKebin MINGW64 ~/OneDrive/Documents/00_Projects/Coursera/Intro to Github/mcino-Introduction-to-Git-and-GitHub (bug-fix-typo)
+$ git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+kevin@LaptopKebin MINGW64 ~/OneDrive/Documents/00_Projects/Coursera/Intro to Github/mcino-Introduction-to-Git-and-GitHub (main)
+$ git merge bug-fix-typo
+Updating ad95b0a..6b14b17
+Fast-forward
+ README.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
